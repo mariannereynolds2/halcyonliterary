@@ -9,6 +9,14 @@
       "id": "jennifer-lopez"
     },
     {
+      "name": "Elowen Sinclair",
+      "role": "Managing Director",
+      "photo": "/assets/team/eloween-halcyon.jfif",
+      "summary": "Oversees business operations, strategic implementation and the delivery of the firm's literary services.",
+      "bio": "Elowen Sinclair serves as Managing Director of Halcyon Literary House, overseeing the firm's day-to-day operations, strategic implementation and coordination of its literary services.\n\nShe is responsible for aligning departmental objectives, strengthening operational efficiency and maintaining high standards of service delivery across author engagements. Her role encompasses project oversight, resource management and cross-departmental collaboration.\n\nWorking closely with executive leadership, Elowen ensures that the firm's strategic vision translates into effective initiatives, consistent service delivery and sustainable organizational growth.",
+      "id": "elowen-sinclair"
+    },
+    {
       "name": "Kate Ferguson",
       "role": "Author Relations & Outreach Lead",
       "photo": "/assets/team/kate.jpg",
@@ -87,14 +95,6 @@
       "summary": "Helping authors understand their ideal readership and improve their Amazon book listings through reader research and listing optimization.",
       "bio": "Natalie handles reader research and Amazon book optimization. She identifies potential readers based on their interests, preferred genres, and reading habits, helping authors better understand the audience for their books. She also reviews Amazon book listings, including titles, descriptions, keywords, and categories, to help ensure books are clearly presented and easier for relevant readers to discover. She works around each author's goals and provides guidance on improvements and opportunities to strengthen their book's visibility on Amazon.",
       "id": "natalie-brooks"
-    },
-    {
-      "name": "Elowen Sinclair",
-      "role": "Managing Director",
-      "photo": "/assets/team/eloween-halcyon.jfif",
-      "summary": "Oversees business operations, strategic implementation and the delivery of the firm's literary services.",
-      "bio": "Elowen Sinclair serves as Managing Director of Halcyon Literary House, overseeing the firm's day-to-day operations, strategic implementation and coordination of its literary services.\n\nShe is responsible for aligning departmental objectives, strengthening operational efficiency and maintaining high standards of service delivery across author engagements. Her role encompasses project oversight, resource management and cross-departmental collaboration.\n\nWorking closely with executive leadership, Elowen ensures that the firm's strategic vision translates into effective initiatives, consistent service delivery and sustainable organizational growth.",
-      "id": "elowen-sinclair"
     },
     {
       "name": "Aria Cristina",
