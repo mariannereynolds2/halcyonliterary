@@ -2,10 +2,10 @@
   "core": [
     {
       "name": "Jennifer Lopez",
-      "role": "Founder & CEO, Book Marketing Strategist",
+      "role": "Founder & Chief Executive Officer",
       "photo": "/assets/team/jennifer-lopez.jpg",
-      "summary": "Decides, with you, what your book needs and in what order.",
-      "bio": "Jennifer Lopez founded Halcyon Literary House with a simple belief: writing and publishing a book should not leave an author wondering how to find the people who would genuinely want to read it.\n\nWith 10 years of experience in book marketing, including six years in publishing, Jennifer has spent much of her professional life working with independent and self-published authors. Her background includes Amazon advertising, book positioning, listing optimization, reader acquisition, and building stronger author platforms.\n\nOver the years, she came to recognize a recurring challenge. Authors were investing deeply in their books, yet many lacked the strategic support needed to navigate the increasingly competitive world of book marketing. Jennifer wanted to build a company that could approach those challenges with greater care, clarity, and individual attention.\n\nThat ambition became Halcyon Literary House.\n\nToday, as Founder and CEO, Jennifer guides the company's vision while continuing to bring her marketing expertise to the work. She believes effective promotion begins with understanding the book, the audience it was written for, and the author's goals, rather than offering every writer the same solution.\n\nHer purpose is to help authors make confident, informed decisions about their publishing journeys and give their books a stronger opportunity to find the readers they deserve.",
+      "summary": "Leads the firm's strategic direction, publishing initiatives and author development.",
+      "bio": "Jennifer Lopez is the Founder and Chief Executive Officer of Halcyon Literary House, where she leads the firm's strategic direction, author development initiatives and integrated publishing and marketing services.\n\nWith a decade of experience in book marketing, including six years in publishing, her professional background spans literary positioning, audience development, digital advertising, book discoverability and author brand strategy.\n\nJennifer oversees the development of tailored strategies for independent authors, bringing together expertise across publishing, marketing, publicity and reader engagement. Her approach combines market intelligence, creative direction and strategic planning to strengthen the commercial positioning of books and support the long-term development of authors' careers.\n\nUnder her leadership, Halcyon is focused on delivering a coordinated, research-driven approach to publishing and author development.",
       "id": "jennifer-lopez"
     },
     {
@@ -87,6 +87,14 @@
       "summary": "Helping authors understand their ideal readership and improve their Amazon book listings through reader research and listing optimization.",
       "bio": "Natalie handles reader research and Amazon book optimization. She identifies potential readers based on their interests, preferred genres, and reading habits, helping authors better understand the audience for their books. She also reviews Amazon book listings, including titles, descriptions, keywords, and categories, to help ensure books are clearly presented and easier for relevant readers to discover. She works around each author's goals and provides guidance on improvements and opportunities to strengthen their book's visibility on Amazon.",
       "id": "natalie-brooks"
+    },
+    {
+      "name": "Elowen Sinclair",
+      "role": "Managing Director",
+      "photo": "/assets/team/eloween-halcyon.jfif",
+      "summary": "Oversees business operations, strategic implementation and the delivery of the firm's literary services.",
+      "bio": "Elowen Sinclair serves as Managing Director of Halcyon Literary House, overseeing the firm's day-to-day operations, strategic implementation and coordination of its literary services.\n\nShe is responsible for aligning departmental objectives, strengthening operational efficiency and maintaining high standards of service delivery across author engagements. Her role encompasses project oversight, resource management and cross-departmental collaboration.\n\nWorking closely with executive leadership, Elowen ensures that the firm's strategic vision translates into effective initiatives, consistent service delivery and sustainable organizational growth.",
+      "id": "elowen-sinclair"
     },
     {
       "name": "Aria Cristina",
