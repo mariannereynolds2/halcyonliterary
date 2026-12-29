@@ -389,12 +389,12 @@ def home():
   <div class="wrap">
     <p class="kicker">Beyond the house</p>
     <h2>Where readers find their next book.</h2>
-    <p class="lede">Halcyon also runs two destinations for readers. Both put good books in front of the people most likely to love them.</p>
+    <p class="lede">Halcyon connects readers with books through its reader destinations. For further editorial coverage, explore the related publication <a href="https://halobookreview.com/" rel="nofollow">Halo Book Review</a>.</p>
     <div class="imprints">
       <a class="imprint" href="https://picked.halcyonliterary.com" target="_blank" rel="noopener">
         <span class="imp-name" {NT}>Picked by Halcyon</span>
         <span class="imp-line">Books we would actually hand to a friend.</span>
-        <span class="imp-desc">Editorial book picks across eight genre shelves, with the story of why each book was chosen and the author behind it. Readers can receive the picks by email, and authors can submit their books for consideration.</span>
+        <span class="imp-desc">Book picks across ten genre shelves, with dedicated editorial features for selected books and their authors. Readers can receive the picks by email, and authors can submit their books for consideration.</span>
         <span class="imp-go">Visit Picked by Halcyon</span>
       </a>
       <a class="imprint" href="https://directory.halcyonliterary.com" target="_blank" rel="noopener">
