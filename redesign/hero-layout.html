@@ -81,32 +81,17 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--navy);outline-offse
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
 
-/* Literary mosaic: existing book artwork and original team portraits. */
-.hero-study{width:100%;max-width:none;margin:0;padding:48px max(42px,calc((100vw - 1396px)/2)) 58px;display:grid;grid-template-columns:.76fr 1.24fr;gap:52px;align-items:center;min-height:0;background:#17243B}
-.copy-study{max-width:490px}
-.study-label{font-size:12px;color:#D9C5A3;font-weight:500;margin:0 0 20px}
-.copy-study h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(43px,5.15vw,78px);font-weight:500;line-height:1.01;letter-spacing:-.045em;margin:0 0 24px;color:#FFFFFF}
-.copy-study p:last-child{font-size:15px;line-height:1.75;color:#A9B8CA;max-width:360px;margin:0}
-.literary-mosaic{display:grid;grid-template-columns:.98fr 1.07fr .95fr;gap:12px;align-items:start;min-width:0}
-.mosaic-column{min-width:0;display:flex;flex-direction:column;gap:12px}
-.mosaic-column:first-child{padding-top:30px}
-.mosaic-column:last-child{padding-top:18px}
-.mosaic-tile{position:relative;width:100%;min-width:0;margin:0;background:transparent;overflow:hidden}
-.mosaic-tile>img{display:block;width:100%;height:100%;object-fit:cover}
-.mosaic-portrait{aspect-ratio:1.2}
-.mosaic-portrait>img{object-position:center 16%}
-.mosaic-book{aspect-ratio:2/3}
-.mosaic-book>img{object-fit:contain;object-position:center}
-.mosaic-device{aspect-ratio:1.10;overflow:hidden;isolation:isolate}
-.mosaic-device .mockup{position:absolute;filter:drop-shadow(1px 2px 1px rgba(0,0,0,.3)) drop-shadow(0 0 .6px rgba(255,255,255,.45))}
-.mosaic-device .cutout{position:relative;width:100%;height:100%;overflow:hidden}
-.mosaic-device .cutout img{position:absolute;display:block;height:auto;max-width:none;pointer-events:none}
-.mosaic-tablet{left:5%;bottom:7%;width:55%;aspect-ratio:530/785;z-index:1}
-.mosaic-tablet .cutout{border-radius:7% / 4.7%}.mosaic-tablet .cutout img{width:283.019%;left:-86.792%;top:-13.758%}
-.mosaic-phone{left:66%;bottom:7%;width:29%;aspect-ratio:258/524;z-index:2}
-.mosaic-phone .cutout{border-radius:14.3% / 7.4%}.mosaic-phone .cutout img{width:387.597%;left:-139.922%;top:-28.626%}
-@media(max-width:1130px){.hero-study{padding:36px 28px 45px;gap:30px}.copy-study h1{font-size:clamp(39px,5vw,64px)}.literary-mosaic,.mosaic-column{gap:9px}.mosaic-column:first-child{padding-top:23px}.mosaic-column:last-child{padding-top:13px}}
-@media(max-width:760px){.hero-study{grid-template-columns:1fr;padding:37px 19px 35px;gap:32px}.copy-study h1{font-size:clamp(43px,9.5vw,58px);margin-bottom:16px}.copy-study p:last-child{font-size:14px}.literary-mosaic,.mosaic-column{gap:8px}.mosaic-column:first-child{padding-top:17px}.mosaic-column:last-child{padding-top:10px}.mosaic-device .mockup{filter:drop-shadow(2px 3px 3px rgba(23,36,59,.12))}}
+/* Typography-led hero: centered editorial headline and curated book gallery. */
+.hero-study{width:100%;max-width:none;margin:0;padding:67px max(40px,calc((100vw - 1390px)/2)) 68px;background:#17243B;color:#fff;text-align:center;overflow:hidden}
+.copy-study{max-width:940px;margin:0 auto}
+.study-label{font-size:12px;color:#D9C5A3;font-weight:500;margin:0 0 15px}
+.copy-study h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(55px,7.25vw,104px);font-weight:500;line-height:1;letter-spacing:-.045em;margin:0 auto 19px;color:#FFFFFF}
+.copy-study p:last-child{font-size:16px;line-height:1.7;color:#A9B8CA;max-width:570px;margin:0 auto}
+.book-gallery{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:end;gap:18px;max-width:1250px;margin:52px auto 0;padding:0}
+.gallery-book{min-width:0;margin:0;aspect-ratio:2/3;filter:drop-shadow(0 7px 12px rgba(0,0,0,.25));display:flex;align-items:flex-end;justify-content:center}
+.gallery-book img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom}
+@media(max-width:1130px){.hero-study{padding:57px 28px 54px}.copy-study h1{font-size:clamp(50px,7.65vw,84px)}.book-gallery{gap:12px;margin-top:42px}}
+@media(max-width:760px){.hero-study{padding:43px 18px 41px}.copy-study h1{font-size:clamp(44px,9.5vw,65px);margin-bottom:15px}.copy-study p:last-child{font-size:14px;max-width:340px}.book-gallery{grid-template-columns:repeat(7,minmax(108px,27vw));gap:10px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#A9B8CA transparent;margin-top:35px;padding:4px 2px 13px;justify-content:start}.gallery-book{scroll-snap-align:start;filter:drop-shadow(0 4px 6px rgba(0,0,0,.15))}}
 </style>
 </head>
 <body>
@@ -190,23 +175,15 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--navy);outline-offse
   </div>
 </header>
 <main id="main" class="hero-study">
-  <div class="copy-study"><p class="study-label">Hero layout study</p><h1 id="preview-title">Headline goes here.</h1><p id="preview-note">We'll decide on the headline, supporting message and buttons after reviewing the literary mosaic.</p></div>
-  <div class="literary-mosaic" role="group" aria-label="An editorial mosaic of existing Halcyon book covers and team portraits">
-    <div class="mosaic-column">
-      <figure class="mosaic-tile mosaic-portrait"><img src="../assets/team/jennifer-lopez.jpg" alt="Jennifer Lopez, Halcyon Literary House founder"></figure>
-      <figure class="mosaic-tile mosaic-book"><img src="../assets/books/vampire-island-of-nightfall.jpg" alt="Vampire Island of Nightfall by Jade Christy"></figure>
-    </div>
-    <div class="mosaic-column">
-      <figure class="mosaic-tile mosaic-book"><img src="../assets/books/wrecked-by-you.jpg" alt="Wrecked By You by Kate Sweden"></figure>
-      <figure class="mosaic-tile mosaic-portrait"><img src="../assets/team/amanda.jpg" alt="Amanda K. Morales, Halcyon Director of Editorial Services"></figure>
-    </div>
-    <div class="mosaic-column">
-      <figure class="mosaic-tile mosaic-book"><img src="../assets/books/the-immortals-lie.jpg" alt="The Immortal's Lie by Jade Christy"></figure>
-      <figure class="mosaic-tile mosaic-device" aria-label="Digital editions">
-        <div class="mockup mosaic-tablet"><div class="cutout"><img src="assets/meurtre-sur-les-rails.webp" alt="Meurtre sur les rails by Véronique Elyotrisky"></div></div>
-        <div class="mockup mosaic-phone"><div class="cutout"><img src="assets/reversal.webp" alt="Reversal! by Raj Agrawal"></div></div>
-      </figure>
-    </div>
+  <div class="copy-study"><p class="study-label">Hero layout study</p><h1 id="preview-title">Headline goes here.</h1><p id="preview-note">We'll decide on the headline, supporting message and buttons after reviewing the typography-led layout.</p></div>
+  <div class="book-gallery" role="group" aria-label="Selected books by Halcyon authors">
+    <figure class="gallery-book"><img src="../assets/books/kenya-safari.jpg" alt="Kenya Safari: A Guide for the First-Time Visitor by Jim Walker"></figure>
+    <figure class="gallery-book"><img src="../assets/books/reversal.jpg" alt="Reversal! by Raj Agrawal"></figure>
+    <figure class="gallery-book"><img src="../assets/books/meurtre-sur-les-rails.jpg" alt="Meurtre sur les rails by Véronique Elyotrisky"></figure>
+    <figure class="gallery-book"><img src="../assets/books/wrecked-by-you.jpg" alt="Wrecked By You by Kate Sweden"></figure>
+    <figure class="gallery-book"><img src="../assets/books/cindy-where-are-you.jpg" alt="Cindy, Where Are You? by Roger Rapel"></figure>
+    <figure class="gallery-book"><img src="../assets/books/the-immortals-lie.jpg" alt="The Immortal's Lie by Jade Christy"></figure>
+    <figure class="gallery-book"><img src="../assets/books/vampire-island-of-nightfall.jpg" alt="Vampire Island of Nightfall by Jade Christy"></figure>
   </div>
 </main>
 <script>
