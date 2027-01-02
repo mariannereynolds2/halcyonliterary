@@ -103,15 +103,15 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--navy);outline-offse
 .feature-object{position:relative;height:clamp(300px,29vw,389px);aspect-ratio:503/884;filter:drop-shadow(14px 18px 13px rgba(0,0,0,.38)) drop-shadow(0 0 .6px rgba(255,255,255,.2))}
 .feature-object .cutout{position:relative;width:100%;height:100%;overflow:hidden}
 .feature-object .cutout img{position:absolute;display:block;height:auto;max-width:none;pointer-events:none}
-.feature-object.is-immortal{aspect-ratio:503/884;transform:rotate(-3deg)}
+.feature-object.is-immortal{aspect-ratio:503/884;--angle:-3deg}
 .feature-object.is-immortal .cutout{clip-path:polygon(0% 1.2%,10.4% 0%,100% 4.5%,98.8% 93.6%,11% 100%,0% 98.3%)}
 .feature-object.is-immortal img{width:298.211%;left:-101.193%;top:-14.480%}
-.feature-object.is-wrecked,.feature-object.is-vampire{aspect-ratio:563/871;transform:rotate(-2deg)}
+.feature-object.is-wrecked,.feature-object.is-vampire{aspect-ratio:563/871;--angle:-2deg}
 .feature-object.is-wrecked .cutout,.feature-object.is-vampire .cutout{clip-path:polygon(0% 2.25%,92.5% 0%,100% 2%,99% 95.5%,91.9% 100%,1.5% 94.1%)}
 .feature-object.is-wrecked img,.feature-object.is-vampire img{width:266.430%;left:-76.377%;top:-15.729%}
-.feature-object.is-tablet{aspect-ratio:530/785;transform:rotate(-3deg)}
+.feature-object.is-tablet{aspect-ratio:530/785;--angle:-3deg}
 .feature-object.is-tablet .cutout{border-radius:7% / 4.7%}.feature-object.is-tablet img{width:283.019%;left:-86.792%;top:-13.758%}
-.feature-object.is-phone{aspect-ratio:258/524;transform:rotate(3deg)}
+.feature-object.is-phone{aspect-ratio:258/524;--angle:3deg}
 .feature-object.is-phone .cutout{border-radius:14.3% / 7.4%}.feature-object.is-phone img{width:387.597%;left:-139.922%;top:-28.626%}
 .feature-caption{grid-column:1;display:flex;gap:20px;align-items:flex-end;justify-content:space-between;border-top:1px solid rgba(169,184,202,.29);padding:15px 3px 0;min-width:0}
 .feature-caption .portfolio-label{font-size:10px;letter-spacing:.095em;text-transform:uppercase;font-weight:600;color:#D9C5A3;margin:0 0 6px}
@@ -126,6 +126,41 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--navy);outline-offse
 @media(max-width:1130px){.hero-inner{padding:43px 28px 48px;gap:32px;min-height:510px}.hero-copy h1{font-size:clamp(53px,6vw,70px)}.portfolio-showcase{gap:16px 16px}.feature-stage{min-height:335px}.feature-object{height:clamp(260px,32vw,342px)}.feature-picks{gap:7px}.book-pick{height:64px;width:47px}.portfolio-showcase{grid-template-columns:minmax(0,1fr) 47px}}
 @media(max-width:850px){.hero-inner{grid-template-columns:1fr;gap:32px;padding:41px 24px 45px;min-height:0}.hero-copy{max-width:620px;padding:0}.hero-copy h1{font-size:clamp(52px,8vw,73px);margin-bottom:21px}.hero-copy .hero-lede{font-size:15px}.hero-actions{margin-top:24px}.portfolio-showcase{max-width:600px;width:100%;margin:0 auto;grid-template-columns:minmax(0,1fr) 48px;gap:13px 18px}.feature-stage{min-height:300px;padding:10px 0 0}.feature-object{height:clamp(260px,51vw,340px)}.feature-caption h2{font-size:24px}.feature-picks{gap:7px}}
 @media(max-width:420px){.hero-inner{padding:36px 18px 38px}.hero-copy h1{font-size:49px}.hero-copy .hero-lede{font-size:14px}.hero-cta{min-height:44px;padding-inline:16px;font-size:12px}.feature-stage{min-height:260px}.feature-object{height:245px}.portfolio-showcase{grid-template-columns:minmax(0,1fr) 42px;gap:10px 12px}.book-pick{width:42px;height:55px;padding:2px}.feature-caption h2{font-size:22px}}
+
+/* Enhanced author showcase and credibility indicators. */
+.hero-inner{min-height:605px;padding-top:48px;padding-bottom:51px}
+.hero-trust{display:grid;grid-template-columns:1fr 1fr;align-items:center;max-width:510px;gap:19px;margin-top:32px;padding-top:23px;border-top:1px solid rgba(169,184,202,.24)}
+.reach-proof{display:flex;align-items:center;gap:13px;min-width:0}
+.reach-proof svg{flex:0 0 38px;width:38px;height:38px;color:#D9C5A3}
+.reach-proof span{font-size:13px;font-weight:500;line-height:1.45;color:#E4EAF3}
+.author-proof{border-left:1px solid rgba(169,184,202,.25);padding-left:22px;min-width:0}
+.author-proof .metric-value{display:flex;align-items:baseline;font-variant-numeric:tabular-nums;font-size:33px;font-weight:600;line-height:1.03;letter-spacing:-.055em;color:#fff}
+.author-proof .metric-plus{color:#D9C5A3;margin-left:2px;font-size:.78em}
+.author-proof .metric-label{display:block;margin-top:5px;font-size:12px;font-weight:500;color:#C5D1E0}
+.portfolio-showcase{gap:19px 24px;grid-template-columns:minmax(0,1fr) 58px}
+.feature-atmosphere{inset:-15% -10% -6% -18%;mask-image:radial-gradient(ellipse at 53% 45%,#000 5%,#000 37%,transparent 76%);-webkit-mask-image:radial-gradient(ellipse at 53% 45%,#000 5%,#000 37%,transparent 76%)}
+.feature-atmosphere img{opacity:.32;filter:saturate(.9) blur(28px);transform:scale(1.12)}
+.feature-stage{min-height:405px}
+.feature-stage::before{content:"";position:absolute;z-index:0;width:min(90%,435px);aspect-ratio:1;border-radius:50%;background:radial-gradient(ellipse at 51% 43%,rgba(169,184,202,.155),rgba(169,184,202,.055) 45%,transparent 72%);border:1px solid rgba(169,184,202,.065);pointer-events:none}
+.feature-stage::after{content:"";position:absolute;z-index:0;left:19%;right:19%;bottom:0;height:7%;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.23),transparent 72%);filter:blur(10px);pointer-events:none}
+.feature-object{z-index:1;height:clamp(300px,29.6vw,400px);transform:rotate(var(--angle,0deg));will-change:transform,opacity}
+.feature-object.is-revealing{animation:feature-reveal .68s cubic-bezier(.2,.7,.25,1) both}
+@keyframes feature-reveal{from{opacity:.05;transform:translateY(13px) scale(.96) rotate(var(--angle,0deg))}to{opacity:1;transform:translateY(0) scale(1) rotate(var(--angle,0deg))}}
+.feature-caption{position:relative;border-top:0;padding:18px 3px 0;align-items:center}
+.feature-caption .portfolio-label{letter-spacing:.08em}
+.feature-progress{position:absolute;top:0;left:0;right:0;height:2px;background:rgba(169,184,202,.22);overflow:hidden}
+.feature-progress span{display:block;width:100%;height:100%;background:#D9C5A3;transform:scaleX(0);transform-origin:left}
+.cycle-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:0 0 auto;padding:8px 10px;background:transparent;border:1px solid rgba(169,184,202,.4);border-radius:2px;color:#E4EAF3;font-size:11px;font-weight:500;cursor:pointer}
+.cycle-toggle:hover{border-color:#D9C5A3;color:#fff}
+.cycle-toggle:focus-visible{outline:2px solid #D9C5A3;outline-offset:3px}
+.cycle-icon{display:inline-block;width:9px;height:10px;border-left:2px solid currentColor;border-right:2px solid currentColor}
+.cycle-toggle.is-paused .cycle-icon{height:0;width:0;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:7px solid currentColor;border-right:0}
+.book-pick{width:58px;height:80px;padding:4px;opacity:.76}
+.book-pick[aria-pressed="true"]{box-shadow:0 0 0 1px rgba(217,197,163,.16);opacity:1}
+@media(max-width:1130px){.hero-inner{min-height:0;padding:43px 28px 48px}.portfolio-showcase{grid-template-columns:minmax(0,1fr) 47px;gap:16px}.feature-stage{min-height:335px}.feature-object{height:clamp(260px,32vw,342px)}.book-pick{width:47px;height:64px}.hero-trust{gap:13px;margin-top:28px;padding-top:21px}.author-proof{padding-left:17px}.reach-proof{gap:10px}.reach-proof svg{width:32px;height:32px;flex-basis:32px}}
+@media(max-width:850px){.hero-inner{grid-template-columns:1fr;gap:34px;padding:40px 24px 42px}.portfolio-showcase{grid-template-columns:minmax(0,1fr) 48px;gap:13px 18px}.feature-stage{min-height:300px}.feature-object{height:clamp(260px,51vw,340px)}.hero-trust{max-width:485px}.feature-caption{padding-top:16px}}
+@media(max-width:420px){.hero-inner{padding:35px 18px 37px}.hero-trust{gap:12px;margin-top:24px;padding-top:18px}.reach-proof span{font-size:12px}.reach-proof svg{width:29px;height:29px;flex-basis:29px}.author-proof .metric-value{font-size:29px}.author-proof .metric-label{font-size:11px}.portfolio-showcase{grid-template-columns:minmax(0,1fr) 42px;gap:10px 12px}.feature-stage{min-height:260px}.feature-object{height:245px}.book-pick{width:42px;height:55px;padding:2px}.feature-caption{gap:10px}.cycle-toggle{padding:7px 8px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){.feature-object.is-revealing{animation:none!important}.feature-object{will-change:auto}}
 </style>
 </head>
 <body>
@@ -214,14 +249,20 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--navy);outline-offse
       <h1><span>Build the book.</span><em>Reach the reader.</em></h1>
       <p class="hero-lede">We work alongside independent authors to refine their books, publish with confidence, and build meaningful connections with readers through thoughtful marketing and publicity.</p>
       <div class="hero-actions"><a class="hero-cta primary" href="../services.html">Explore our services</a><a class="hero-cta secondary" href="../contact.html">Talk to our team</a></div>
+      <div class="hero-trust" aria-label="Halcyon reach">
+        <div class="reach-proof"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="20"></circle><ellipse cx="24" cy="24" rx="9" ry="20"></ellipse><path d="M4 24h40M8.5 12.5h31M8.5 35.5h31"></path></svg><span>Connecting with<br>readers worldwide</span></div>
+        <div class="author-proof"><div class="metric-value" role="group" aria-label="100 plus authors served"><span id="author-count" aria-hidden="true">100</span><span class="metric-plus" aria-hidden="true">+</span></div><span class="metric-label" aria-hidden="true">Authors served</span></div>
+      </div>
     </div>
     <div class="portfolio-showcase" aria-label="Selected books from Halcyon's author portfolio">
       <div class="feature-atmosphere" aria-hidden="true"><img id="feature-backdrop" src="../assets/books/the-immortals-lie.jpg" alt=""></div>
       <div class="feature-stage">
         <div id="feature-object" class="feature-object is-immortal"><div class="cutout"><img id="feature-image" src="assets/the-immortals-lie.webp" alt="The Immortal's Lie by Jade Christy"></div></div>
       </div>
-      <div class="feature-caption" aria-live="polite">
-        <div><p class="portfolio-label">From our author portfolio</p><h2 id="feature-title">The Immortal's Lie</h2><p id="feature-author" class="feature-author">Jade Christy</p></div>
+      <div class="feature-caption" id="feature-caption">
+        <div class="feature-progress" aria-hidden="true"><span id="feature-progress"></span></div>
+        <div id="feature-description" aria-live="off"><p class="portfolio-label">From our author portfolio</p><h2 id="feature-title">The Immortal's Lie</h2><p id="feature-author" class="feature-author">Jade Christy</p></div>
+        <button class="cycle-toggle" id="cycle-toggle" type="button" aria-label="Pause automatic book rotation"><span class="cycle-icon" aria-hidden="true"></span><span id="cycle-label">Pause</span></button>
       </div>
       <div class="feature-picks" role="group" aria-label="Choose a featured book">
         <button class="book-pick" type="button" data-book="immortal" aria-label="Feature The Immortal's Lie by Jade Christy" aria-pressed="true"><img src="../assets/books/the-immortals-lie.jpg" alt=""></button>
@@ -313,16 +354,58 @@ const books={
   tablet:{title:"Meurtre sur les rails",author:"Véronique Elyotrisky",mockup:"meurtre-sur-les-rails.webp",cover:"meurtre-sur-les-rails.jpg"},
   phone:{title:"Reversal!",author:"Raj Agrawal",mockup:"reversal.webp",cover:"reversal.jpg"}
 };
-const picks=[...document.querySelectorAll('.book-pick')];
-const object=document.querySelector('#feature-object'),image=document.querySelector('#feature-image'),backdrop=document.querySelector('#feature-backdrop'),title=document.querySelector('#feature-title'),author=document.querySelector('#feature-author');
-picks.forEach(button=>button.addEventListener('click',()=>{
-  const key=button.dataset.book,book=books[key];if(!book)return;
+const picks=[...document.querySelectorAll('.book-pick')],keys=picks.map(p=>p.dataset.book);
+const showcase=document.querySelector('.portfolio-showcase');
+const object=document.querySelector('#feature-object'),image=document.querySelector('#feature-image'),backdrop=document.querySelector('#feature-backdrop'),title=document.querySelector('#feature-title'),author=document.querySelector('#feature-author'),description=document.querySelector('#feature-description');
+const progress=document.querySelector('#feature-progress'),toggle=document.querySelector('#cycle-toggle'),toggleLabel=document.querySelector('#cycle-label');
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)'),finePointer=window.matchMedia('(hover: hover) and (pointer: fine)');
+const DURATION=6200;
+let index=0,elapsed=0,lastTime=null,manualPause=reduced.matches,hovered=false,focusInside=false,animationToken=0;
+Object.values(books).forEach(book=>{const cover=new Image();cover.src='../assets/books/'+book.cover;const mockup=new Image();mockup.src='assets/'+book.mockup;});
+function selectBook(next,manual=false){
+  index=(next+keys.length)%keys.length;
+  const key=keys[index],book=books[key];
+  const myToken=++animationToken;
+  description.setAttribute('aria-live',manual?'polite':'off');
   object.className='feature-object is-'+key;
   image.src='assets/'+book.mockup;image.alt=book.title+' by '+book.author;
   backdrop.src='../assets/books/'+book.cover;
   title.textContent=book.title;author.textContent=book.author;
-  picks.forEach(p=>p.setAttribute('aria-pressed',String(p===button)));
-}));})();
+  picks.forEach((p,i)=>p.setAttribute('aria-pressed',String(i===index)));
+  if(!reduced.matches){requestAnimationFrame(()=>{if(myToken===animationToken)object.classList.add('is-revealing')});}
+  elapsed=0;progress.style.transform='scaleX(0)';
+}
+function isPaused(){return manualPause||hovered||focusInside||document.hidden;}
+function updatePlayback(){
+  toggleLabel.textContent=manualPause?'Play':'Pause';
+  toggle.setAttribute('aria-label',manualPause?'Play automatic book rotation':'Pause automatic book rotation');
+  toggle.classList.toggle('is-paused',manualPause);
+}
+picks.forEach((button,i)=>button.addEventListener('click',()=>selectBook(i,true)));
+toggle.addEventListener('click',()=>{manualPause=!manualPause;updatePlayback();});
+showcase.addEventListener('pointerenter',()=>{if(finePointer.matches)hovered=true;});
+showcase.addEventListener('pointerleave',()=>{hovered=false;});
+showcase.addEventListener('focusin',e=>{focusInside=e.target!==toggle;});
+showcase.addEventListener('focusout',()=>{requestAnimationFrame(()=>focusInside=showcase.contains(document.activeElement)&&document.activeElement!==toggle);});
+reduced.addEventListener('change',()=>{manualPause=reduced.matches;updatePlayback();});
+function frame(now){
+  if(lastTime===null)lastTime=now;
+  const delta=Math.min(now-lastTime,100);lastTime=now;
+  if(!isPaused()){
+    elapsed+=delta;
+    if(elapsed>=DURATION)selectBook(index+1,false);
+  }
+  progress.style.transform='scaleX('+Math.min(elapsed/DURATION,1)+')';
+  requestAnimationFrame(frame);
+}
+updatePlayback();requestAnimationFrame(frame);
+const count=document.querySelector('#author-count');
+if(!reduced.matches){
+  const start=performance.now(),duration=1450;
+  function countUp(now){const t=Math.min((now-start)/duration,1);const eased=1-Math.pow(1-t,3);count.textContent=String(Math.round(100*eased));if(t<1)requestAnimationFrame(countUp);else count.textContent='100';}
+  count.textContent='0';requestAnimationFrame(countUp);
+}
+})();
 </script>
 </body>
 </html>
