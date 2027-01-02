@@ -87,11 +87,11 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--navy);outline-offse
 .study-label{font-size:12px;color:#D9C5A3;font-weight:500;margin:0 0 15px}
 .copy-study h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(55px,7.25vw,104px);font-weight:500;line-height:1;letter-spacing:-.045em;margin:0 auto 19px;color:#FFFFFF}
 .copy-study p:last-child{font-size:16px;line-height:1.7;color:#A9B8CA;max-width:570px;margin:0 auto}
-.book-gallery{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:end;gap:18px;max-width:1250px;margin:52px auto 0;padding:0}
-.gallery-book{min-width:0;margin:0;aspect-ratio:2/3;filter:drop-shadow(0 7px 12px rgba(0,0,0,.25));display:flex;align-items:flex-end;justify-content:center}
-.gallery-book img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom}
+.book-gallery{display:flex;justify-content:center;align-items:end;gap:18px;max-width:1250px;margin:52px auto 0;padding:0}
+.gallery-book{flex:0 0 auto;min-width:0;height:clamp(135px,17.8vw,245px);margin:0;filter:drop-shadow(0 7px 12px rgba(0,0,0,.25));display:flex;align-items:flex-end;justify-content:center}
+.gallery-book img{display:block;width:auto;height:100%;max-width:none;object-fit:contain;object-position:center bottom}
 @media(max-width:1130px){.hero-study{padding:57px 28px 54px}.copy-study h1{font-size:clamp(50px,7.65vw,84px)}.book-gallery{gap:12px;margin-top:42px}}
-@media(max-width:760px){.hero-study{padding:43px 18px 41px}.copy-study h1{font-size:clamp(44px,9.5vw,65px);margin-bottom:15px}.copy-study p:last-child{font-size:14px;max-width:340px}.book-gallery{grid-template-columns:repeat(7,minmax(108px,27vw));gap:10px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#A9B8CA transparent;margin-top:35px;padding:4px 2px 13px;justify-content:start}.gallery-book{scroll-snap-align:start;filter:drop-shadow(0 4px 6px rgba(0,0,0,.15))}}
+@media(max-width:760px){.hero-study{padding:43px 18px 41px}.copy-study h1{font-size:clamp(44px,9.5vw,65px);margin-bottom:15px}.copy-study p:last-child{font-size:14px;max-width:340px}.book-gallery{gap:10px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#A9B8CA transparent;margin-top:35px;padding:4px 2px 13px;justify-content:flex-start}.gallery-book{height:clamp(148px,42vw,210px);scroll-snap-align:start;filter:drop-shadow(0 4px 6px rgba(0,0,0,.15))}}
 </style>
 </head>
 <body>
@@ -177,7 +177,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--navy);outline-offse
 <main id="main" class="hero-study">
   <div class="copy-study"><p class="study-label">Hero layout study</p><h1 id="preview-title">Headline goes here.</h1><p id="preview-note">We'll decide on the headline, supporting message and buttons after reviewing the typography-led layout.</p></div>
   <div class="book-gallery" role="group" aria-label="Selected books by Halcyon authors">
-    <figure class="gallery-book"><img src="../assets/books/kenya-safari.jpg" alt="Kenya Safari: A Guide for the First-Time Visitor by Jim Walker"></figure>
+    <figure class="gallery-book"><img src="../assets/books/thresholds.jpg" alt="Thresholds by Gerry van den Brekel"></figure>
     <figure class="gallery-book"><img src="../assets/books/reversal.jpg" alt="Reversal! by Raj Agrawal"></figure>
     <figure class="gallery-book"><img src="../assets/books/meurtre-sur-les-rails.jpg" alt="Meurtre sur les rails by Véronique Elyotrisky"></figure>
     <figure class="gallery-book"><img src="../assets/books/wrecked-by-you.jpg" alt="Wrecked By You by Kate Sweden"></figure>
