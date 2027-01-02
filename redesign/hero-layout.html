@@ -81,30 +81,32 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--navy);outline-offse
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
 
-/* Concept-only, separate from the approved navigation preview. */
-.hero-study{max-width:1440px;margin:0 auto;padding:56px 38px 76px;display:grid;grid-template-columns:0.8fr 1.22fr;gap:50px;align-items:center;min-height:calc(100svh - 132px)}
-.copy-study{max-width:480px}
+/* Hero composition study: one seamless white background. */
+.hero-study{max-width:1500px;margin:0 auto;padding:38px 38px 58px;display:grid;grid-template-columns:.77fr 1.23fr;gap:40px;align-items:center;min-height:calc(100svh - 130px);background:#fff}
+.copy-study{max-width:490px}
 .study-label{font-size:12px;color:#63718A;font-weight:500;margin:0 0 20px}
-.copy-study h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(43px,5vw,76px);font-weight:500;line-height:1.02;letter-spacing:-.045em;margin:0 0 24px;color:#17243B}
+.copy-study h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(43px,5.3vw,80px);font-weight:500;line-height:1.01;letter-spacing:-.045em;margin:0 0 24px;color:#17243B}
 .copy-study p:last-child{font-size:15px;line-height:1.75;color:#63718A;max-width:360px;margin:0}
-.book-study{position:relative;isolation:isolate;aspect-ratio:1.36;min-width:0;overflow:hidden;border-radius:4px;background:radial-gradient(ellipse at 37% 22%,#F8FAFC 0%,#EDF1F6 29%,#D4DEEA 69%,#BCC9DA 100%);border:1px solid #D7E0EB}
-.book-study::before{content:"";position:absolute;inset:auto 0 0;height:23%;background:linear-gradient(0deg,rgba(23,36,59,.065),transparent);z-index:-1}
-.mockup{position:absolute;filter:drop-shadow(8px 16px 8px rgba(23,36,59,.20))}
+.book-study{position:relative;isolation:isolate;aspect-ratio:1.40;min-width:0;background:transparent}
+.podium{position:absolute;left:2.5%;right:2.5%;bottom:8%;height:27%;z-index:0;filter:drop-shadow(0 13px 12px rgba(23,36,59,.13))}
+.podium::before{content:"";position:absolute;inset:23% 0 0;border-radius:0 0 50% 50% / 0 0 43% 43%;background:linear-gradient(92deg,#eeeeee 0%,#f9f9f9 27%,#ffffff 58%,#e4e4e4 100%);border:1px solid #e4e4e4}
+.podium::after{content:"";position:absolute;left:0;right:0;top:0;height:60%;border-radius:50%;background:linear-gradient(175deg,#fff 0%,#fbfbfb 50%,#efefef 100%);border:1px solid #e3e3e3;box-shadow:inset 0 1px 2px rgba(255,255,255,.8)}
+.mockup{position:absolute;filter:drop-shadow(5px 8px 6px rgba(23,36,59,.19))}
+.mockup::before{content:"";position:absolute;left:5%;right:4%;bottom:-1%;height:5%;background:rgba(23,36,59,.24);filter:blur(5px);border-radius:50%;z-index:-1}
 .mockup .cutout{position:relative;width:100%;height:100%;overflow:hidden}
 .mockup img{position:absolute;display:block;height:auto;max-width:none;pointer-events:none}
-.tablet{left:3%;top:26%;width:19.5%;aspect-ratio:530/785;z-index:1;transform:rotate(-4deg)}
+.tablet{left:3.3%;bottom:27.6%;width:19.8%;aspect-ratio:530/785;z-index:1}
 .tablet .cutout{border-radius:7% / 4.7%}.tablet img{width:283.019%;left:-86.792%;top:-13.758%}
-.immortal{left:21.8%;top:23.5%;width:20.4%;aspect-ratio:503/884;z-index:3;transform:rotate(-3deg)}
+.immortal{left:41.8%;bottom:20.7%;width:23%;aspect-ratio:503/884;z-index:4}
 .immortal .cutout{clip-path:polygon(0% 1.2%,10.4% 0%,100% 4.5%,98.8% 93.6%,11% 100%,0% 98.3%)}.immortal img{width:298.211%;left:-101.193%;top:-14.480%}
-.wrecked{left:42%;top:15%;width:23.4%;aspect-ratio:563/871;z-index:4;transform:rotate(1deg)}
-.vampire{left:65.2%;top:24%;width:21.4%;aspect-ratio:563/871;z-index:2;transform:rotate(4deg)}
+.wrecked{left:21.4%;bottom:24.7%;width:22.1%;aspect-ratio:563/871;z-index:3}
+.vampire{left:64%;bottom:25%;width:22.2%;aspect-ratio:563/871;z-index:2}
 .wrecked .cutout,.vampire .cutout{clip-path:polygon(0% 2.25%,92.5% 0%,100% 2%,99% 95.5%,91.9% 100%,1.5% 94.1%)}
 .wrecked img,.vampire img{width:266.430%;left:-76.377%;top:-15.729%}
-.phone{left:86%;top:44%;width:10.6%;aspect-ratio:258/524;z-index:5;transform:rotate(3deg)}
+.phone{left:86.3%;bottom:22.8%;width:10.1%;aspect-ratio:258/524;z-index:5}
 .phone .cutout{border-radius:14.3% / 7.4%}.phone img{width:387.597%;left:-139.922%;top:-28.626%}
-.study-caption{grid-column:2;text-align:center;font-size:12px;color:#66758B;margin:-36px 0 0}
-@media(max-width:1130px){.hero-study{padding:45px 26px 60px;gap:30px}.copy-study h1{font-size:clamp(39px,5vw,64px)}.study-caption{margin-top:-16px}}
-@media(max-width:760px){.hero-study{grid-template-columns:1fr;padding:44px 19px 40px;gap:30px;min-height:0}.copy-study h1{font-size:46px;margin-bottom:14px}.copy-study p:last-child{font-size:14px}.book-study{width:100%;aspect-ratio:1.3}.study-caption{grid-column:1;margin:-17px 0 0}.mockup{filter:drop-shadow(4px 8px 4px rgba(23,36,59,.2))}}
+@media(max-width:1130px){.hero-study{padding:38px 26px 52px;gap:26px}.copy-study h1{font-size:clamp(39px,5vw,64px)}}
+@media(max-width:760px){.hero-study{grid-template-columns:1fr;padding:37px 19px 30px;gap:0;min-height:0}.copy-study h1{font-size:46px;margin-bottom:14px}.copy-study p:last-child{font-size:14px}.book-study{width:100%;aspect-ratio:1.35}.mockup{filter:drop-shadow(3px 5px 3px rgba(23,36,59,.16))}.podium{filter:drop-shadow(0 7px 7px rgba(23,36,59,.13))}}
 </style>
 </head>
 <body>
@@ -189,14 +191,14 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--navy);outline-offse
 </header>
 <main id="main" class="hero-study">
   <div class="copy-study"><p class="study-label">Hero layout study</p><h1 id="preview-title">Headline goes here.</h1><p id="preview-note">We'll decide on the headline, supporting message and buttons after reviewing the book arrangement.</p></div>
-  <div class="book-study" role="group" aria-label="Proposed arrangement of the five author book mockups">
+  <div class="book-study" role="group" aria-label="Five original author book mockups on a white exhibition podium">
+    <div class="podium" aria-hidden="true"></div>
     <div class="mockup tablet"><div class="cutout"><img src="assets/meurtre-sur-les-rails.webp" alt="Meurtre sur les rails by Véronique Elyotrisky, tablet edition"></div></div>
     <div class="mockup immortal"><div class="cutout"><img src="assets/the-immortals-lie.webp" alt="The Immortal's Lie by Jade Christy"></div></div>
     <div class="mockup wrecked"><div class="cutout"><img src="assets/wrecked-by-you.webp" alt="Wrecked By You by Kate Sweden"></div></div>
     <div class="mockup vampire"><div class="cutout"><img src="assets/vampire-island.webp" alt="Vampire Island of Nightfall by Jade Christy"></div></div>
     <div class="mockup phone"><div class="cutout"><img src="assets/reversal.webp" alt="Reversal! by Raj Agrawal, phone edition"></div></div>
   </div>
-  <p class="study-caption">Placement preview using your five original mockups.</p>
 </main>
 <script>
 (()=>{
