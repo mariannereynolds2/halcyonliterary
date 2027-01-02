@@ -5,6 +5,9 @@ set -e
 if [ "${CF_PAGES_BRANCH:-}" = "redesign-2027" ]; then
   mkdir -p public
   cp redesign/index.html public/index.html
+  mkdir -p public/hero-layout/assets
+  cp redesign/hero-layout.html public/hero-layout/index.html
+  cp redesign/hero-assets/*.webp public/hero-layout/assets/
   exit 0
 fi
 pip install --quiet -r requirements.txt || echo "pip install failed, building without optional packages"

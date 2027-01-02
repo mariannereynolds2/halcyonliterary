@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#17243B">
+<title>Halcyon Literary House | Hero layout study</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#17243B;--white:#FFFFFF;--slate:#A9B8CA;--champagne:#D9C5A3;
+  --ink:#17243B;--line:#E4E9EF;--pale:#F4F6F9;
+  --font:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--white);color:var(--ink);font-family:var(--font);font-synthesis:none}
+button,a{-webkit-tap-highlight-color:transparent}
+button{font:inherit}
+a{color:inherit;text-decoration:none}
+button:focus-visible,a:focus-visible{outline:2px solid var(--navy);outline-offset:4px}
+[hidden]{display:none!important}
+.skip-link{position:absolute;left:16px;top:-80px;z-index:100;background:var(--white);padding:12px 18px}
+.skip-link:focus{top:8px}
+.site-header{position:relative;z-index:10;background:var(--white);border-bottom:1px solid var(--line)}
+.announcement{height:35px;display:flex;justify-content:center;align-items:center;padding:0 18px;background:var(--navy);color:var(--white);font-size:11px;font-weight:500;letter-spacing:.025em;text-align:center}
+.header-row{width:min(100%,1440px);margin:auto;padding:0 38px;display:flex;align-items:center;gap:32px;min-height:94px}
+.brand{display:inline-flex;flex:0 0 auto;align-items:center;width:223px}
+.brand svg{width:100%;height:auto;display:block}
+.main-nav{margin-inline:auto;align-self:stretch;display:flex;align-items:stretch}
+.nav-list{display:flex;align-items:stretch;gap:5px;list-style:none;padding:0;margin:0}
+.nav-item{position:relative;display:flex;align-items:stretch}
+.nav-trigger{display:flex;align-items:center;justify-content:center;gap:7px;padding:0 12px;position:relative;white-space:nowrap;border:0;background:transparent;color:var(--navy);font-size:13px;font-weight:600;cursor:pointer}
+.nav-trigger::after{content:"";position:absolute;height:2px;background:var(--navy);bottom:0;left:12px;right:12px;transform:scaleX(0);transform-origin:center;transition:transform .17s ease}
+.nav-trigger:hover::after,.nav-trigger[aria-expanded="true"]::after{transform:scaleX(1)}
+.chevron{width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-top:-3px;transition:transform .17s ease;opacity:.8}
+.nav-trigger[aria-expanded="true"] .chevron{transform:rotate(225deg);margin-top:3px}
+.dropdown{position:absolute;left:0;top:100%;width:255px;list-style:none;margin:0;padding:8px;background:var(--white);border:1px solid var(--line);border-top:2px solid var(--champagne);border-radius:0 0 6px 6px;box-shadow:0 12px 28px rgba(23,36,59,.12);z-index:20}
+.nav-item:last-child .dropdown{left:auto;right:0}
+.dropdown li{margin:0;padding:0}
+.dropdown a{display:block;padding:12px 14px;font-size:13px;line-height:1.45;font-weight:500;border-radius:3px;transition:background .15s,color .15s}
+.dropdown a:hover,.dropdown a:focus-visible{background:var(--pale);color:var(--navy)}
+.dropdown a:focus-visible{outline-offset:-2px}
+.contact-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border:1px solid var(--navy);background:var(--navy);color:var(--white);font-weight:600;font-size:13px;white-space:nowrap;border-radius:3px;transition:background .15s ease,color .15s ease}
+.contact-button:hover{background:var(--white);color:var(--navy)}
+.desktop-contact{flex:0 0 auto}
+.menu-toggle,.mobile-contact{display:none}
+.preview-main{min-height:calc(100svh - 130px);background:var(--white);padding:64px 28px;display:flex;align-items:flex-start;justify-content:center;text-align:center}
+.preview-status{margin-top:64px;color:#63718A;max-width:460px}
+.preview-status p{font-size:13px;line-height:1.7;margin:0}
+.preview-status h1{font-family:Georgia,serif;font-size:34px;font-weight:400;color:var(--navy);margin:0 0 12px}
+@media(min-width:1131px) and (max-width:1240px){
+  .header-row{padding-inline:26px;gap:20px}.brand{width:206px}.nav-trigger{padding-inline:9px}.nav-trigger::after{left:9px;right:9px}.nav-list{gap:2px}
+}
+@media(max-width:1130px){
+  .header-row{padding:0 25px;min-height:79px;gap:18px;justify-content:space-between}
+  .brand{width:212px}
+  .menu-toggle{display:inline-flex;align-items:center;gap:10px;padding:10px 0 10px 10px;color:var(--navy);border:0;background:transparent;font-size:13px;font-weight:600;cursor:pointer}
+  .hamburger{width:22px;height:16px;display:flex;flex-direction:column;justify-content:space-between;position:relative}
+  .hamburger span{height:1.7px;background:currentColor;width:100%;display:block;transition:transform .18s,opacity .18s}
+  .menu-toggle[aria-expanded="true"] .hamburger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .menu-toggle[aria-expanded="true"] .hamburger span:nth-child(2){opacity:0}
+  .menu-toggle[aria-expanded="true"] .hamburger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .desktop-contact{display:none}
+  .main-nav{display:none;position:absolute;top:100%;left:0;right:0;max-height:calc(100svh - 114px);overflow-y:auto;padding:7px 25px 24px;background:var(--white);border-top:1px solid var(--line);box-shadow:0 12px 25px rgba(23,36,59,.09);margin:0}
+  .main-nav.is-open{display:block}
+  .nav-list{display:block}
+  .nav-item{display:block;border-bottom:1px solid var(--line)}
+  .nav-trigger{padding:17px 0;width:100%;justify-content:space-between;font-size:15px}
+  .nav-trigger::after{display:none}
+  .chevron{width:7px;height:7px}
+  .dropdown{position:static;width:100%;border:0;border-radius:0;box-shadow:none;padding:0 0 9px 12px;margin:0}
+  .dropdown a{padding:11px 12px;font-size:14px;font-weight:400}
+  .mobile-contact{display:flex;width:100%;margin-top:22px}
+}
+@media(max-width:420px){
+  .announcement{height:32px;font-size:10px}.header-row{min-height:74px;padding-inline:18px}.brand{width:191px}.main-nav{padding-inline:18px;max-height:calc(100svh - 106px)}
+  .preview-main{padding-top:40px}.preview-status{margin-top:35px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+
+/* Concept-only, separate from the approved navigation preview. */
+.hero-study{max-width:1440px;margin:0 auto;padding:56px 38px 76px;display:grid;grid-template-columns:0.8fr 1.22fr;gap:50px;align-items:center;min-height:calc(100svh - 132px)}
+.copy-study{max-width:480px}
+.study-label{font-size:12px;color:#63718A;font-weight:500;margin:0 0 20px}
+.copy-study h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(43px,5vw,76px);font-weight:500;line-height:1.02;letter-spacing:-.045em;margin:0 0 24px;color:#17243B}
+.copy-study p:last-child{font-size:15px;line-height:1.75;color:#63718A;max-width:360px;margin:0}
+.book-study{position:relative;isolation:isolate;aspect-ratio:1.36;min-width:0;overflow:hidden;border-radius:4px;background:radial-gradient(ellipse at 37% 22%,#F8FAFC 0%,#EDF1F6 29%,#D4DEEA 69%,#BCC9DA 100%);border:1px solid #D7E0EB}
+.book-study::before{content:"";position:absolute;inset:auto 0 0;height:23%;background:linear-gradient(0deg,rgba(23,36,59,.065),transparent);z-index:-1}
+.mockup{position:absolute;filter:drop-shadow(8px 16px 8px rgba(23,36,59,.20))}
+.mockup .cutout{position:relative;width:100%;height:100%;overflow:hidden}
+.mockup img{position:absolute;display:block;height:auto;max-width:none;pointer-events:none}
+.tablet{left:3.8%;top:24.5%;width:21%;aspect-ratio:530/785;z-index:1;transform:rotate(-6deg)}
+.tablet .cutout{border-radius:7% / 4.7%}.tablet img{width:283.019%;left:-86.792%;top:-13.758%}
+.immortal{left:21%;top:24%;width:22.6%;aspect-ratio:503/884;z-index:3;transform:rotate(-4deg)}
+.immortal .cutout{clip-path:polygon(0% 1.2%,10.4% 0%,100% 4.5%,98.8% 93.6%,11% 100%,0% 98.3%)}.immortal img{width:298.211%;left:-101.193%;top:-14.480%}
+.wrecked{left:39.5%;top:13%;width:25.1%;aspect-ratio:563/871;z-index:4;transform:rotate(1deg)}
+.vampire{left:62.7%;top:23%;width:23.7%;aspect-ratio:563/871;z-index:2;transform:rotate(5deg)}
+.wrecked .cutout,.vampire .cutout{clip-path:polygon(0% 2.25%,92.5% 0%,100% 2%,99% 95.5%,91.9% 100%,1.5% 94.1%)}
+.wrecked img,.vampire img{width:266.430%;left:-76.377%;top:-15.729%}
+.phone{left:84.5%;top:43%;width:11.5%;aspect-ratio:258/524;z-index:5;transform:rotate(4deg)}
+.phone .cutout{border-radius:14.3% / 7.4%}.phone img{width:387.597%;left:-139.922%;top:-28.626%}
+.study-caption{grid-column:2;text-align:center;font-size:12px;color:#66758B;margin:-36px 0 0}
+@media(max-width:1130px){.hero-study{padding:45px 26px 60px;gap:30px}.copy-study h1{font-size:clamp(39px,5vw,64px)}.study-caption{margin-top:-16px}}
+@media(max-width:760px){.hero-study{grid-template-columns:1fr;padding:44px 19px 40px;gap:30px;min-height:0}.copy-study h1{font-size:46px;margin-bottom:14px}.copy-study p:last-child{font-size:14px}.book-study{width:100%;aspect-ratio:1.3}.study-caption{grid-column:1;margin:-17px 0 0}.mockup{filter:drop-shadow(4px 8px 4px rgba(23,36,59,.2))}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="header">
+  <div class="announcement">Now accepting book submissions for our January campaigns.</div>
+  <div class="header-row">
+    <a class="brand" href="/" aria-label="Halcyon Literary House, home">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 72" role="img" aria-labelledby="logo-title">
+        <title id="logo-title">Halcyon Literary House</title>
+        <g fill="none" stroke="#17243B" stroke-width="3"><path d="M4 8h56v56H4z"/><path d="M16 20v32M48 20v32M16 36h32"/><path d="M16 20c9 0 16 5 16 14 0-9 7-14 16-14"/></g>
+        <circle cx="32" cy="36" r="3.7" fill="#D9C5A3"/>
+        <g fill="#17243B"><text x="76" y="34" font-family="Georgia,serif" font-size="30" letter-spacing="-.5">HALCYON</text><text x="77" y="54" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="4.1">LITERARY HOUSE</text></g>
+      </svg>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="menu-label">Menu</span><span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li class="nav-item">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="about-menu">About<span class="chevron" aria-hidden="true"></span></button>
+          <ul class="dropdown" id="about-menu" hidden>
+            <li><a href="#our-story" data-preview="Our Story">Our Story</a></li>
+            <li><a href="#our-team" data-preview="Our Team">Our Team</a></li>
+            <li><a href="#our-approach" data-preview="Our Approach">Our Approach</a></li>
+            <li><a href="#careers" data-preview="Careers">Careers</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="services-menu">Services<span class="chevron" aria-hidden="true"></span></button>
+          <ul class="dropdown" id="services-menu" hidden>
+            <li><a href="#editorial-services" data-preview="Editorial Services">Editorial Services</a></li>
+            <li><a href="#book-publishing" data-preview="Book Publishing">Book Publishing</a></li>
+            <li><a href="#book-marketing" data-preview="Book Marketing">Book Marketing</a></li>
+            <li><a href="#publicity-media" data-preview="Publicity &amp; Media">Publicity &amp; Media</a></li>
+            <li><a href="#reader-engagement" data-preview="Reader Engagement">Reader Engagement</a></li>
+            <li><a href="#author-branding" data-preview="Author Branding">Author Branding</a></li>
+            <li><a href="#packages-pricing" data-preview="Packages &amp; Pricing">Packages &amp; Pricing</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="portfolio-menu">Portfolio<span class="chevron" aria-hidden="true"></span></button>
+          <ul class="dropdown" id="portfolio-menu" hidden>
+            <li><a href="#featured-projects" data-preview="Featured Projects">Featured Projects</a></li>
+            <li><a href="#our-authors" data-preview="Our Authors">Our Authors</a></li>
+            <li><a href="#case-studies" data-preview="Case Studies">Case Studies</a></li>
+            <li><a href="#testimonials" data-preview="Testimonials">Testimonials</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="partners-menu">Partners<span class="chevron" aria-hidden="true"></span></button>
+          <ul class="dropdown" id="partners-menu" hidden>
+            <li><a href="#our-partners" data-preview="Our Partners">Our Partners</a></li>
+            <li><a href="#literary-network" data-preview="Literary Network">Literary Network</a></li>
+            <li><a href="#our-platforms" data-preview="Our Platforms">Our Platforms</a></li>
+            <li><a href="#become-a-partner" data-preview="Become a Partner">Become a Partner</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="events-menu">Events<span class="chevron" aria-hidden="true"></span></button>
+          <ul class="dropdown" id="events-menu" hidden>
+            <li><a href="#upcoming-events" data-preview="Upcoming Events">Upcoming Events</a></li>
+            <li><a href="#workshops-webinars" data-preview="Workshops &amp; Webinars">Workshops &amp; Webinars</a></li>
+            <li><a href="#author-talks" data-preview="Author Talks">Author Talks</a></li>
+            <li><a href="#past-events" data-preview="Past Events">Past Events</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="resources-menu">Resources<span class="chevron" aria-hidden="true"></span></button>
+          <ul class="dropdown" id="resources-menu" hidden>
+            <li><a href="#articles-insights" data-preview="Articles &amp; Insights">Articles &amp; Insights</a></li>
+            <li><a href="#author-guides" data-preview="Author Guides">Author Guides</a></li>
+            <li><a href="#author-tools" data-preview="Author Tools">Author Tools</a></li>
+            <li><a href="#newsletter" data-preview="Newsletter">Newsletter</a></li>
+            <li><a href="#faqs" data-preview="FAQs">FAQs</a></li>
+          </ul>
+        </li>
+      </ul>
+      <a class="contact-button mobile-contact" href="#contact" data-preview="Contact Us">Contact Us</a>
+    </nav>
+    <a class="contact-button desktop-contact" href="#contact" data-preview="Contact Us">Contact Us</a>
+  </div>
+</header>
+<main id="main" class="hero-study">
+  <div class="copy-study"><p class="study-label">Hero layout study</p><h1 id="preview-title">Headline goes here.</h1><p id="preview-note">We'll decide on the headline, supporting message and buttons after reviewing the book arrangement.</p></div>
+  <div class="book-study" role="group" aria-label="Proposed arrangement of the five author book mockups">
+    <div class="mockup tablet"><div class="cutout"><img src="assets/meurtre-sur-les-rails.webp" alt="Meurtre sur les rails by Véronique Elyotrisky, tablet edition"></div></div>
+    <div class="mockup immortal"><div class="cutout"><img src="assets/the-immortals-lie.webp" alt="The Immortal's Lie by Jade Christy"></div></div>
+    <div class="mockup wrecked"><div class="cutout"><img src="assets/wrecked-by-you.webp" alt="Wrecked By You by Kate Sweden"></div></div>
+    <div class="mockup vampire"><div class="cutout"><img src="assets/vampire-island.webp" alt="Vampire Island of Nightfall by Jade Christy"></div></div>
+    <div class="mockup phone"><div class="cutout"><img src="assets/reversal.webp" alt="Reversal! by Raj Agrawal, phone edition"></div></div>
+  </div>
+  <p class="study-caption">Placement preview using your five original mockups.</p>
+</main>
+<script>
+(()=>{
+  const header=document.querySelector('#header');
+  const nav=document.querySelector('#main-nav');
+  const toggle=document.querySelector('.menu-toggle');
+  const menuLabel=toggle.querySelector('.menu-label');
+  const items=[...document.querySelectorAll('.nav-item')];
+  const desktop=window.matchMedia('(min-width:1131px)');
+  const finePointer=window.matchMedia('(hover:hover) and (pointer:fine)');
+  let active=null,pinned=false,closeTimer=null;
+  function closeItem(){
+    clearTimeout(closeTimer);
+    if(active){
+      active.querySelector('.nav-trigger').setAttribute('aria-expanded','false');
+      active.querySelector('.dropdown').hidden=true;
+      active=null;
+    }
+    pinned=false;
+  }
+  function openItem(item,byClick=false){
+    clearTimeout(closeTimer);
+    if(active!==item){closeItem();active=item}
+    pinned=byClick;
+    item.querySelector('.nav-trigger').setAttribute('aria-expanded','true');
+    item.querySelector('.dropdown').hidden=false;
+  }
+  function setMobile(open){
+    toggle.setAttribute('aria-expanded',String(open));
+    menuLabel.textContent=open?'Close':'Menu';
+    nav.classList.toggle('is-open',open);
+    if(!open)closeItem();
+  }
+  items.forEach(item=>{
+    const button=item.querySelector('.nav-trigger');
+    button.addEventListener('click',()=>{
+      if(active===item&&(!desktop.matches||pinned)){closeItem()}
+      else{openItem(item,true)}
+    });
+    item.addEventListener('pointerenter',()=>{
+      if(desktop.matches&&finePointer.matches){clearTimeout(closeTimer);if(active!==item)openItem(item,false)}
+    });
+    item.addEventListener('pointerleave',()=>{
+      if(desktop.matches&&finePointer.matches&&!pinned&&active===item){
+        closeTimer=setTimeout(()=>{if(active===item&&!item.contains(document.activeElement))closeItem()},120);
+      }
+    });
+    item.addEventListener('focusout',()=>{
+      requestAnimationFrame(()=>{if(desktop.matches&&active===item&&!item.contains(document.activeElement)&&!item.matches(':hover'))closeItem()});
+    });
+  });
+  toggle.addEventListener('click',()=>setMobile(toggle.getAttribute('aria-expanded')!=='true'));
+  document.addEventListener('pointerdown',event=>{if(!header.contains(event.target)){closeItem();if(!desktop.matches)setMobile(false)}});
+  document.addEventListener('keydown',event=>{
+    if(event.key==='Escape'){
+      if(active){const button=active.querySelector('.nav-trigger');closeItem();button.focus();}
+      else if(!desktop.matches&&nav.classList.contains('is-open')){setMobile(false);toggle.focus();}
+    }
+  });
+  desktop.addEventListener('change',()=>{closeItem();setMobile(false)});
+  const title=document.querySelector('#preview-title');
+  const note=document.querySelector('#preview-note');
+  document.querySelectorAll('[data-preview]').forEach(link=>link.addEventListener('click',event=>{
+    event.preventDefault();
+    const name=link.dataset.preview;
+    const wasMobile=!desktop.matches&&nav.classList.contains('is-open');
+    closeItem();if(wasMobile)setMobile(false);
+    if(name==='Home'){title.hidden=true;title.textContent='';note.textContent='Navigation preview. The remaining homepage sections will be developed separately.';}
+    else{title.hidden=false;title.textContent=name;note.textContent='This page is part of the approved navigation structure and will be developed separately.';}
+    if(wasMobile)toggle.focus();
+  }));
+})();
+</script>
+</body>
+</html>
